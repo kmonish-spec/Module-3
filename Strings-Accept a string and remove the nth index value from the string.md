@@ -15,8 +15,11 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+<img width="687" height="375" alt="image" src="https://github.com/user-attachments/assets/cd8e8116-04cc-4e70-82e3-6af278cc7526" />
 
 ## Output
+<img width="695" height="265" alt="image" src="https://github.com/user-attachments/assets/99412735-88cd-4fd0-8713-a7f500e2faf3" />
+
 
 ## Result
+The Python program successfully removes the character at index n (2 → 't') and returns the updated string (pyhon).
