@@ -14,7 +14,11 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+<img width="671" height="357" alt="image" src="https://github.com/user-attachments/assets/b0f9c951-b66b-4d39-90de-afd73701eef8" />
+
 ## Output
+<img width="682" height="210" alt="image" src="https://github.com/user-attachments/assets/e18b88dc-b843-49be-8f1c-3ca223d20cad" />
+
 
 ## Result
+The Python program successfully filters and prints all words from items that do not contain the lowercase letter 'e' (['goal', 'sit']) using re.search().
